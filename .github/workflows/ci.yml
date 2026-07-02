@@ -1,16 +1,14 @@
 name: CI
 
-# Run the test suite on every push and pull request to main.
 on:
   push:
-    branches: [ master ]
+    branches: [main, master]
   pull_request:
-    branches: [ master ]
+    branches: [main, master]
 
 jobs:
   test:
-    # Run on YOUR machine, not on a GitHub-hosted runner.
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
 
     steps:
       - name: Check out the code
